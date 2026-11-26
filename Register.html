@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>||
+            <a href="events.html">Events</a>||
+            <a href="register.html">Register</a>
+        </nav>
+        <h1>TechFest 2026🚀</h1>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h1>Register for TechFest 2026</h1>
+            <p>Fill out the form below to register for the event.</p>
+
+            <fieldset>
+                <legend>Registration Details</legend>
+
+            <form action="submit_registration.php" method="POST">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter Your Name"><br>
+
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter Your Email"><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required><br><br>
+
+                <label for="event">Select Event:</label>
+                <select id="event" name="event">
+                    <option value="hackathon">Hackathon</option>
+                    <option value="workshops">Workshops</option>
+                    <option value="guest_lectures">Guest Lectures</option>
+                </select><br><br>
+
+                <input type="submit" value="Register">
+
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 TechFest. All rights reserved. <a href="#">Email Us</a></p>
+    </footer>
+
+    
+</body>
+</html>
